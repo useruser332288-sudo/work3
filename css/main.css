@@ -1,0 +1,116 @@
+body {
+  background-color: #f7dff0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background: #ff97e5;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-weight: bold;
+}
+.news-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.news-card {
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.news-card h2 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: rgb(255, 0, 221);
+    font-weight: bold;
+}
+.news-page {
+    width: 80%;
+    margin: 20px auto;
+    line-height: 1.6;
+    font-size: 18px;
+}
+.back-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #fc2ace;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back-btn:hover {
+    background: #c91ba3;
+}
+table.schedule {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+table.schedule th, table.schedule td {
+    border: 1px solid #ff97e5;
+    padding: 10px;
+    text-align: center;
+}
+
+table.schedule th {
+    background: #ff97e5;
+    font-weight: bold;
+}
+.contact-form {
+    width: 350px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ff97e5;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    background: #c91ba3;
+    color: white;
+    border-radius: 5px;
+}
